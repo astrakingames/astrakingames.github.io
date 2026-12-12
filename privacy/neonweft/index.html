@@ -30,7 +30,7 @@
     <p>NeonWeft saves your level progress, stars, game preferences, energy, gems, quest and reward progress, and related timestamps in its app storage. The game uses these records to resume play and calculate progress and timers. The test has no NeonWeft player account, real-money purchases, or studio gameplay server. Local saves remain in app storage until you clear the app's data or remove the app. Clearing data can erase your progress.</p>
 
     <h2>Ads, consent and diagnostics</h2>
-    <p>The test build includes Google Mobile Ads, Google’s User Messaging Platform, Firebase Analytics and Firebase Crashlytics components. Ads and telemetry are disabled in the test configuration. Firebase Analytics and Crashlytics collection are set to off. This policy will be reviewed before those features are enabled for a later release.</p>
+    <p>The test build includes Google Mobile Ads, Google’s User Messaging Platform (UMP), Firebase Analytics and Firebase Crashlytics. In this test, the game’s advertising and consent flow is off, so that flow does not start UMP or request ads. The game’s telemetry flow is also off, and the Android configuration disables automatic Firebase Analytics and Crashlytics collection. We will review this policy before enabling these features in a later release.</p>
     <p>Google Play provides the test distribution service. For information about Google’s handling of data when you use its services, see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
     <h2>Policy page and support messages</h2>
